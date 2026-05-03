@@ -1,3 +1,8 @@
+import json
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent.parent))
+
 import streamlit as st
 from agent.agent import ComparadorAgent
 
@@ -22,12 +27,15 @@ def init_state():
         st.session_state.messages = [{"role": "assistant", "content": WELCOME}]
     if "reasoning" not in st.session_state:
         st.session_state.reasoning = []
+    if "tool_calls" not in st.session_state:
+        st.session_state.tool_calls = []
 
 
 def reset():
     st.session_state.agent.reset()
     st.session_state.messages = [{"role": "assistant", "content": WELCOME}]
     st.session_state.reasoning = []
+    st.session_state.tool_calls = []
 
 
 init_state()
@@ -57,8 +65,14 @@ with col_chat:
                 {"role": "assistant", "content": result["response"]}
             )
 
+            updated = False
             if result["reasoning"]:
                 st.session_state.reasoning.append(result["reasoning"])
+                updated = True
+            if result["tool_calls"]:
+                st.session_state.tool_calls.extend(result["tool_calls"])
+                updated = True
+            if updated:
                 st.rerun()
 
     st.button("Nueva consulta", on_click=reset, type="secondary")
@@ -67,17 +81,37 @@ with col_chat:
 with col_panel:
     st.markdown("### 🧠 Razonamiento del agente")
 
-    if not st.session_state.reasoning:
+    has_content = st.session_state.reasoning or st.session_state.tool_calls
+    if not has_content:
         st.info(
-            "El razonamiento aparecerá aquí cuando Luca tenga suficiente información "
-            "para hacer una recomendación."
+            "El razonamiento y los llamados a tools aparecerán aquí cuando Luca "
+            "empiece a procesar tu perfil."
         )
     else:
-        latest = st.session_state.reasoning[-1]
-        st.code(latest, language=None)
+        if st.session_state.reasoning:
+            st.markdown("#### Recomendación")
+            st.code(st.session_state.reasoning[-1], language=None)
 
-        if len(st.session_state.reasoning) > 1:
-            with st.expander(f"Razonamientos anteriores ({len(st.session_state.reasoning) - 1})"):
-                for r in reversed(st.session_state.reasoning[:-1]):
-                    st.code(r, language=None)
-                    st.divider()
+            if len(st.session_state.reasoning) > 1:
+                with st.expander(f"Recomendaciones anteriores ({len(st.session_state.reasoning) - 1})"):
+                    for r in reversed(st.session_state.reasoning[:-1]):
+                        st.code(r, language=None)
+                        st.divider()
+
+        if st.session_state.tool_calls:
+            st.markdown("#### Tools ejecutadas")
+            for tc in st.session_state.tool_calls:
+                with st.expander(f"🔧 `{tc['tool']}`"):
+                    st.markdown("**Args:**")
+                    st.json(tc["args"])
+                    st.markdown("**Result:**")
+                    result_data = tc["result"]
+                    if isinstance(result_data, list):
+                        st.caption(f"{len(result_data)} productos encontrados")
+                        st.json([{
+                            "id": p["id"],
+                            "nombre": p["nombre"],
+                            "costo_anual": p.get("costo_anual_ars"),
+                        } for p in result_data])
+                    else:
+                        st.json(result_data)
