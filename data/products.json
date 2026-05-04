@@ -1,9 +1,17 @@
 {
   "_meta": {
-    "snapshot_date": "2025-04-01",
+    "snapshot_date": "2026-04-01",
     "categoria": "tarjetas_credito",
     "pais": "AR",
-    "nota": "Datos aproximados para MVP. Verificar valores actualizados en sitios oficiales antes de producción."
+    "fuentes": [
+      "sitios oficiales de los emisores",
+      "naranjax.com/ayuda/cuales-son-los-costos-de-las-tarjetas (28/03/2026)",
+      "bbva.com.ar/tablas/comitarj.pdf (04/2026)",
+      "sirchandler.com.ar (04/2026)",
+      "tarjetadecredito.ar",
+      "comparando.digital"
+    ],
+    "nota": "Datos aproximados con referencia a abril 2026. Costos en ARS y tasas cambian frecuentemente. Verificar en los sitios oficiales antes de recomendar o solicitar."
   },
   "productos": [
     {
@@ -17,7 +25,7 @@
         "costo_anual_ars": 0,
         "primer_año_gratis": true,
         "costo_mensual_ars": 0,
-        "notas_costo": "Sin costo de emisión ni mantenimiento"
+        "notas_costo": "Sin costo de emisión, envío ni mantenimiento"
       },
       "requisitos": {
         "ingreso_minimo_ars": null,
@@ -35,7 +43,11 @@
           "max_cuotas": null,
           "comercios_destacados": []
         },
-        "descuentos_destacados": ["Descuentos en comercios adheridos Mastercard"],
+        "descuentos_destacados": [
+          "15% los jueves en Carrefour Online",
+          "25% los miércoles en supermercados en Mercado Libre",
+          "Descuentos en Club Smiles, YPF y PedidosYa Plus"
+        ],
         "beneficios_viaje": false,
         "seguro_viaje": false,
         "acceso_lounges": false
@@ -46,7 +58,7 @@
         "notas": "Tarjeta prepaga, no genera deuda"
       },
       "info": {
-        "url_oficial": "https://www.uala.com.ar",
+        "url_oficial": "https://www.uala.com.ar/tarjeta-de-credito",
         "descripcion_corta": "Cuenta + tarjeta fintech sin requisitos. Ideal como primera tarjeta o para quienes no tienen historial crediticio.",
         "ideal_para": ["primera_tarjeta", "sin_historial", "jovenes", "informales"]
       }
@@ -59,10 +71,10 @@
       "marca": "Visa",
       "categoria": "classic",
       "costos": {
-        "costo_anual_ars": 0,
-        "primer_año_gratis": true,
-        "costo_mensual_ars": 0,
-        "notas_costo": "Sin costo con uso mínimo mensual"
+        "costo_anual_ars": 85956,
+        "primer_año_gratis": false,
+        "costo_mensual_ars": 7163,
+        "notas_costo": "$7.163/mes con IVA (antes sin costo); sin cargo de emisión ni adicionales"
       },
       "requisitos": {
         "ingreso_minimo_ars": null,
@@ -78,22 +90,23 @@
         "cuotas_sin_interes": {
           "disponible": true,
           "max_cuotas": 3,
-          "comercios_destacados": ["comercios Naranja"]
+          "comercios_destacados": ["Plan Z: cualquier comercio adherido Naranja"]
         },
-        "descuentos_destacados": ["Descuentos en red de comercios Naranja"],
+        "descuentos_destacados": ["Descuentos en red de comercios Naranja", "Plan Z hasta 3 cuotas sin interés"],
         "beneficios_viaje": false,
         "seguro_viaje": false,
         "acceso_lounges": false
       },
       "tasas": {
-        "tea_porcentaje": 210,
-        "cft_porcentaje": 280,
-        "notas": "Tasas aproximadas, verificar al solicitar"
+        "tea_porcentaje": 134,
+        "tna_porcentaje": 88,
+        "cft_porcentaje": 177,
+        "notas": "Vigente 28/03/2026. Verificar en naranjax.com/ayuda/cuales-son-los-costos-de-las-tarjetas"
       },
       "info": {
-        "url_oficial": "https://www.naranjax.com",
-        "descripcion_corta": "Fintech con amplia red de comercios adheridos. Buena para consumo cotidiano sin requisitos estrictos.",
-        "ideal_para": ["primera_tarjeta", "consumo_diario", "sin_historial", "interior_del_pais"]
+        "url_oficial": "https://www.naranjax.com/tarjetas-de-credito/tarjeta-naranja-visa",
+        "descripcion_corta": "Fintech con amplia red de comercios adheridos. Ahora tiene costo mensual; buena para quienes usan el ecosistema Naranja y buscan cuotas sin interés.",
+        "ideal_para": ["cuotas", "consumo_diario", "interior_del_pais"]
       }
     },
     {
@@ -107,7 +120,7 @@
         "costo_anual_ars": 0,
         "primer_año_gratis": true,
         "costo_mensual_ars": 0,
-        "notas_costo": "Sin costo"
+        "notas_costo": "Sin costo de emisión ni mantenimiento"
       },
       "requisitos": {
         "ingreso_minimo_ars": null,
@@ -117,42 +130,42 @@
         "historial_crediticio": "basico"
       },
       "beneficios": {
-        "cashback_porcentaje": 5,
-        "cashback_categorias": ["mercadolibre", "todos"],
+        "cashback_porcentaje": null,
+        "cashback_categorias": ["campañas_rotativas", "mercadolibre"],
         "programa_puntos": "Mercado Puntos",
         "cuotas_sin_interes": {
           "disponible": true,
-          "max_cuotas": 12,
-          "comercios_destacados": ["Mercado Libre", "comercios adheridos"]
+          "max_cuotas": 3,
+          "comercios_destacados": ["Mercado Libre", "comercios con QR Mercado Pago"]
         },
-        "descuentos_destacados": ["Cashback en Mercado Libre", "Nivel 3+ mejora cashback"],
+        "descuentos_destacados": ["Cashback por campañas rotativas en ML y socios", "Nivel Mercado Puntos mejora beneficios"],
         "beneficios_viaje": false,
         "seguro_viaje": false,
         "acceso_lounges": false
       },
       "tasas": {
-        "tea_porcentaje": 195,
-        "cft_porcentaje": 260,
-        "notas": "Tasas aproximadas"
+        "tea_porcentaje": 130,
+        "cft_porcentaje": 170,
+        "notas": "Tasas aproximadas; verificar en mercadopago.com.ar/ayuda/costos-financiacion_621"
       },
       "info": {
-        "url_oficial": "https://www.mercadopago.com.ar",
-        "descripcion_corta": "Ideal para usuarios del ecosistema Mercado Libre. Cashback real y cuotas en miles de comercios.",
+        "url_oficial": "https://www.mercadopago.com.ar/tarjeta-de-credito",
+        "descripcion_corta": "Ideal para usuarios del ecosistema Mercado Libre. Sin costo y con cashback por campañas en ML y comercios adheridos.",
         "ideal_para": ["consumo_online", "mercadolibre", "cashback", "cuotas"]
       }
     },
     {
-      "id": "brubank-mastercard",
-      "nombre": "Brubank Mastercard",
+      "id": "brubank-visa",
+      "nombre": "Brubank Visa",
       "emisor": "Brubank",
       "tipo_emisor": "fintech",
-      "marca": "Mastercard",
+      "marca": "Visa",
       "categoria": "classic",
       "costos": {
         "costo_anual_ars": 0,
         "primer_año_gratis": true,
         "costo_mensual_ars": 0,
-        "notas_costo": "Sin costo"
+        "notas_costo": "Plan Lite sin costo. Plan Flex tiene costo mensual bonificable (ver condiciones en la app)"
       },
       "requisitos": {
         "ingreso_minimo_ars": null,
@@ -170,19 +183,19 @@
           "max_cuotas": 3,
           "comercios_destacados": []
         },
-        "descuentos_destacados": ["Tasas competitivas en cuotas"],
+        "descuentos_destacados": ["Plan Flex: límite flexible entre cuotas y contado", "Tarjeta personalizable (colores)"],
         "beneficios_viaje": false,
         "seguro_viaje": false,
         "acceso_lounges": false
       },
       "tasas": {
-        "tea_porcentaje": 180,
-        "cft_porcentaje": 240,
-        "notas": "Una de las tasas más bajas del mercado fintech"
+        "tea_porcentaje": 130,
+        "cft_porcentaje": 168,
+        "notas": "Tasas entre las más bajas del mercado fintech; verificar en brubank.com"
       },
       "info": {
-        "url_oficial": "https://www.brubank.com",
-        "descripcion_corta": "Banco digital con tasas competitivas y operatoria simple. Buena opción para quienes necesitan cuotas a bajo costo.",
+        "url_oficial": "https://www.brubank.com/tarjeta-de-credito",
+        "descripcion_corta": "Banco digital con tasas competitivas. Plan Lite sin costo; Plan Flex con flexibilidad total del límite entre cuotas y contado.",
         "ideal_para": ["bajas_tasas", "cuotas", "digital"]
       }
     },
@@ -194,10 +207,10 @@
       "marca": "Visa",
       "categoria": "classic",
       "costos": {
-        "costo_anual_ars": 0,
-        "primer_año_gratis": true,
-        "costo_mensual_ars": 0,
-        "notas_costo": "Sin costo para clientes con caja de ahorro BNA"
+        "costo_anual_ars": 1600000,
+        "primer_año_gratis": false,
+        "costo_mensual_ars": 133333,
+        "notas_costo": "Costo base $1.600.000/año; bonificado por consumos para clientes con CA en BNA"
       },
       "requisitos": {
         "ingreso_minimo_ars": 200000,
@@ -215,19 +228,19 @@
           "max_cuotas": 12,
           "comercios_destacados": ["supermercados", "electrodomésticos", "indumentaria"]
         },
-        "descuentos_destacados": ["Plan AHORA 12/18/24 habilitado", "Descuentos en fechas especiales"],
+        "descuentos_destacados": ["Plan AHORA 12/18/24 habilitado", "Descuentos en BNA+", "Beneficios en fechas especiales"],
         "beneficios_viaje": false,
         "seguro_viaje": false,
         "acceso_lounges": false
       },
       "tasas": {
-        "tea_porcentaje": 160,
-        "cft_porcentaje": 210,
-        "notas": "Tasas reguladas más bajas del mercado bancario"
+        "tea_porcentaje": 115,
+        "cft_porcentaje": 150,
+        "notas": "Tasas reguladas más bajas del mercado bancario; verificar en bna.com.ar"
       },
       "info": {
         "url_oficial": "https://www.bna.com.ar",
-        "descripcion_corta": "La tarjeta más accesible del sistema bancario formal. Ideal para relación de dependencia con bajos ingresos que quieran cuotas sin interés.",
+        "descripcion_corta": "Tarjeta bancaria con tasas reguladas más bajas del mercado. Costo anual alto en valor nominal pero generalmente bonificado para clientes activos.",
         "ideal_para": ["relacion_dependencia", "cuotas", "bajas_tasas", "primer_banco"]
       }
     },
@@ -239,10 +252,10 @@
       "marca": "Visa",
       "categoria": "gold",
       "costos": {
-        "costo_anual_ars": 180000,
+        "costo_anual_ars": 506748,
         "primer_año_gratis": false,
-        "costo_mensual_ars": 15000,
-        "notas_costo": "Exento con consumo mínimo mensual de $150.000"
+        "costo_mensual_ars": 42229,
+        "notas_costo": "Bonificado con consumos acumulados de $800.000/mes; 6 meses bonificados al inicio"
       },
       "requisitos": {
         "ingreso_minimo_ars": 600000,
@@ -254,25 +267,30 @@
       "beneficios": {
         "cashback_porcentaje": null,
         "cashback_categorias": [],
-        "programa_puntos": "BBVA Puntos",
+        "programa_puntos": "BBVA Miles",
         "cuotas_sin_interes": {
           "disponible": true,
           "max_cuotas": 18,
           "comercios_destacados": ["supermercados", "viajes", "gastronomia", "electrodomésticos"]
         },
-        "descuentos_destacados": ["Plan AHORA 12/18/24", "Descuentos en Despegar", "Beneficios gastronómicos"],
+        "descuentos_destacados": [
+          "20% los lunes en farmacias (Farmacity, Simplicity)",
+          "25% en Cabify (martes, jueves y sábados)",
+          "20% en restaurantes BBVA a la carta",
+          "Plan AHORA 12/18/24"
+        ],
         "beneficios_viaje": true,
         "seguro_viaje": true,
         "acceso_lounges": false
       },
       "tasas": {
-        "tea_porcentaje": 175,
-        "cft_porcentaje": 230,
-        "notas": "Tasas estándar bancarias"
+        "tea_porcentaje": 145,
+        "cft_porcentaje": 190,
+        "notas": "Tasas estándar bancarias; verificar en bbva.com.ar/tablas/tasasTC.pdf"
       },
       "info": {
-        "url_oficial": "https://www.bbva.com.ar",
-        "descripcion_corta": "Tarjeta bancaria de nivel medio con buen programa de cuotas y cobertura de viaje. Buena relación costo-beneficio para ingresos medios.",
+        "url_oficial": "https://www.bbva.com.ar/personas/productos/tarjetas/credito/visa-gold.html",
+        "descripcion_corta": "Tarjeta Gold con programa de miles, cashback en farmacias y transporte, y cobertura de viaje. Bonificada con consumo mensual de $800k.",
         "ideal_para": ["ingresos_medios", "viajes", "cuotas", "banco_tradicional"]
       }
     },
@@ -284,13 +302,13 @@
       "marca": "Mastercard",
       "categoria": "gold",
       "costos": {
-        "costo_anual_ars": 200000,
+        "costo_anual_ars": 540000,
         "primer_año_gratis": false,
-        "costo_mensual_ars": 16700,
-        "notas_costo": "Exento con consumo mínimo o acreditación de haberes"
+        "costo_mensual_ars": 45000,
+        "notas_costo": "Bonificado acreditando haberes o con saldo promedio en inversiones; verificar condiciones actuales en galicia.ar"
       },
       "requisitos": {
-        "ingreso_minimo_ars": 700000,
+        "ingreso_minimo_ars": 500000,
         "tipos_empleo_aceptados": ["relacion_dependencia", "monotributo", "autonomo"],
         "documentacion": ["dni", "recibo_sueldo"],
         "edad_minima": 18,
@@ -305,19 +323,24 @@
           "max_cuotas": 18,
           "comercios_destacados": ["supermercados", "gastronomia", "indumentaria", "electrodomésticos"]
         },
-        "descuentos_destacados": ["Plan AHORA 12/18/24", "Beneficios en supermercados", "Programa Quiero!"],
+        "descuentos_destacados": [
+          "Plan AHORA 12/18/24",
+          "Beneficios en supermercados",
+          "Programa Quiero!",
+          "Master Assist (seguro de viaje)"
+        ],
         "beneficios_viaje": true,
         "seguro_viaje": true,
         "acceso_lounges": false
       },
       "tasas": {
-        "tea_porcentaje": 172,
-        "cft_porcentaje": 228,
-        "notas": "Tasas estándar bancarias"
+        "tea_porcentaje": 143,
+        "cft_porcentaje": 188,
+        "notas": "Tasas estándar bancarias; verificar en galicia.ar"
       },
       "info": {
-        "url_oficial": "https://www.bancogalicia.com",
-        "descripcion_corta": "Uno de los bancos privados más grandes de Argentina. Buen programa de beneficios y amplia red de atención.",
+        "url_oficial": "https://www.galicia.ar/personas",
+        "descripcion_corta": "Uno de los bancos privados más grandes de Argentina. Buen programa de beneficios, Master Assist incluido y amplia red de atención.",
         "ideal_para": ["ingresos_medios", "supermercados", "cuotas", "banco_tradicional"]
       }
     },
@@ -329,10 +352,10 @@
       "marca": "Visa",
       "categoria": "classic",
       "costos": {
-        "costo_anual_ars": 120000,
+        "costo_anual_ars": 300000,
         "primer_año_gratis": false,
-        "costo_mensual_ars": 10000,
-        "notas_costo": "Exento acreditando haberes en Santander"
+        "costo_mensual_ars": 25000,
+        "notas_costo": "Bonificado acreditando haberes en Santander; verificar nuevos precios en santander.com.ar (aumento anunciado 2026)"
       },
       "requisitos": {
         "ingreso_minimo_ars": 400000,
@@ -350,19 +373,19 @@
           "max_cuotas": 12,
           "comercios_destacados": ["supermercados", "gastronomia"]
         },
-        "descuentos_destacados": ["Plan AHORA 12/18/24", "Descuentos en gastronomía"],
+        "descuentos_destacados": ["Plan AHORA 12/18/24", "Descuentos en gastronomía", "Programa Surprise Santander"],
         "beneficios_viaje": false,
         "seguro_viaje": false,
         "acceso_lounges": false
       },
       "tasas": {
-        "tea_porcentaje": 180,
-        "cft_porcentaje": 240,
-        "notas": "Tasas estándar"
+        "tea_porcentaje": 145,
+        "cft_porcentaje": 192,
+        "notas": "Tasas estándar bancarias; verificar en santander.com.ar"
       },
       "info": {
-        "url_oficial": "https://www.santander.com.ar",
-        "descripcion_corta": "Entrada al sistema bancario Santander. Buena para quienes acreditan haberes y quieren evitar el costo anual.",
+        "url_oficial": "https://www.santander.com.ar/personas/tarjetas",
+        "descripcion_corta": "Entrada al sistema bancario Santander. Buena para quienes acreditan haberes; Santander anunció aumentos de comisiones en 2026.",
         "ideal_para": ["relacion_dependencia", "primer_banco", "cuotas"]
       }
     },
@@ -374,10 +397,10 @@
       "marca": "Mastercard",
       "categoria": "platinum",
       "costos": {
-        "costo_anual_ars": 480000,
+        "costo_anual_ars": 1560000,
         "primer_año_gratis": false,
-        "costo_mensual_ars": 40000,
-        "notas_costo": "Exento con consumo mínimo de $500.000/mes"
+        "costo_mensual_ars": 130000,
+        "notas_costo": "Bonificado con consumos de $2.650.000/mes o saldo promedio en cuenta; verificar en santander.com.ar"
       },
       "requisitos": {
         "ingreso_minimo_ars": 1500000,
@@ -395,19 +418,24 @@
           "max_cuotas": 24,
           "comercios_destacados": ["viajes", "gastronomia", "electrodomésticos", "indumentaria"]
         },
-        "descuentos_destacados": ["Acceso prioritario aeropuertos", "Seguro de viaje extendido", "Concierge 24hs"],
+        "descuentos_destacados": [
+          "Acceso prioritario aeropuertos",
+          "Seguro de viaje extendido",
+          "Concierge 24hs",
+          "Programa Surprise Santander"
+        ],
         "beneficios_viaje": true,
         "seguro_viaje": true,
         "acceso_lounges": true
       },
       "tasas": {
-        "tea_porcentaje": 165,
-        "cft_porcentaje": 218,
-        "notas": "Tasas preferenciales para clientes premium"
+        "tea_porcentaje": 135,
+        "cft_porcentaje": 178,
+        "notas": "Tasas preferenciales para clientes premium; verificar en santander.com.ar"
       },
       "info": {
-        "url_oficial": "https://www.santander.com.ar",
-        "descripcion_corta": "Tarjeta premium con beneficios de viaje, acceso a lounges y concierge. Para altos ingresos con consumo mensual elevado.",
+        "url_oficial": "https://www.santander.com.ar/banco/online/personas/tarjetas/visa-platinum",
+        "descripcion_corta": "Tarjeta premium con beneficios de viaje, acceso a lounges y concierge. Bonificada con consumo mensual de $2.650.000.",
         "ideal_para": ["altos_ingresos", "viajes_frecuentes", "premium", "lounges"]
       }
     },
@@ -422,7 +450,7 @@
         "costo_anual_ars": 0,
         "primer_año_gratis": true,
         "costo_mensual_ars": 0,
-        "notas_costo": "Sin costo para clientes con caja de ahorro Ciudad"
+        "notas_costo": "Sin costo para clientes con caja de ahorro Ciudad; verificar condiciones en bancociudad.com.ar"
       },
       "requisitos": {
         "ingreso_minimo_ars": 250000,
@@ -440,19 +468,19 @@
           "max_cuotas": 12,
           "comercios_destacados": ["supermercados", "farmacias", "electrodomésticos"]
         },
-        "descuentos_destacados": ["Plan AHORA 12/18/24", "Descuentos en farmacias", "Beneficios jubilados"],
+        "descuentos_destacados": ["Plan AHORA 12/18/24", "Descuentos en farmacias", "Beneficios especiales para jubilados"],
         "beneficios_viaje": false,
         "seguro_viaje": false,
         "acceso_lounges": false
       },
       "tasas": {
-        "tea_porcentaje": 162,
-        "cft_porcentaje": 215,
-        "notas": "Tasas competitivas como banco público"
+        "tea_porcentaje": 118,
+        "cft_porcentaje": 155,
+        "notas": "Tasas competitivas como banco público porteño; verificar en bancociudad.com.ar"
       },
       "info": {
-        "url_oficial": "https://www.bancociudad.com.ar",
-        "descripcion_corta": "Banco público porteño con tasas bajas y buenos beneficios para jubilados y empleados públicos de CABA.",
+        "url_oficial": "https://www.bancociudad.com.ar/institucional/personas/Tarjetas/Mastercard",
+        "descripcion_corta": "Banco público porteño con tasas bajas y beneficios diferenciados para jubilados y empleados del GCBA.",
         "ideal_para": ["jubilados", "empleados_publicos", "bajas_tasas", "caba"]
       }
     }

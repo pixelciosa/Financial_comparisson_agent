@@ -48,7 +48,7 @@ TOOL_DECLARATIONS = types.Tool(
                         type=types.Type.STRING,
                         description=(
                             "ID del producto. Valores válidos: uala-mastercard, naranja-x-visa, "
-                            "mercadopago-visa, brubank-mastercard, bna-visa-clasica, bbva-visa-gold, "
+                            "mercadopago-visa, brubank-visa, bna-visa-clasica, bbva-visa-gold, "
                             "galicia-mastercard-gold, santander-visa-clasica, "
                             "santander-mastercard-platinum, ciudad-mastercard-clasica"
                         ),
